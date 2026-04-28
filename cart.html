@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review selected products, update quantities, and continue to checkout.">
+  <meta name="theme-color" content="#0f1419">
+  <meta property="og:title" content="Cart — ZYVORA">
+  <meta property="og:description" content="Review selected products, update quantities, and continue to checkout.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://picsum.photos/1200/630?zyvora-commerce">
+  <link rel="canonical" href="https://example.com/cart.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <title>Cart — ZYVORA</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+  <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="ZYVORA home">
+      <strong>ZYVORA</strong>
+      <span>Defined by You</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-nav-link class="">Home</a><a href="shop.html" data-nav-link class="active">Shop</a><a href="about.html" data-nav-link class="">About</a><a href="shipping.html" data-nav-link class="">Shipping</a><a href="contact.html" data-nav-link class="">Contact</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false"></button>
+      <div class="cart-toggle-wrap">
+        <button class="icon-btn" type="button" data-cart-toggle aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </button>
+        <span class="cart-count" data-cart-count>0</span>
+      </div>
+      <button class="hamburger" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-panel">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+<div id="mobile-panel" class="mobile-panel" data-mobile-panel aria-label="Mobile navigation"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="shipping.html">Shipping</a><a href="contact.html">Contact</a></div>
+
+<main id="main">
+  <section class="section compact">
+    <div class="container list-grid">
+      <div>
+        <div class="section-heading reveal"><div class="kicker">Cart</div><h1>Your order summary.</h1></div>
+        <div class="order-card reveal">
+          <div class="notice">Cart is saved locally in your browser. It can later be replaced with a real backend cart and user accounts.</div>
+          <div class="mt-18"></div>
+          <button class="btn btn-outline" onclick="location.href='shop.html'">Continue shopping</button>
+        </div>
+      </div>
+      <aside class="order-card reveal" data-delay="1">
+        <div class="mini-cart-summary">
+          <div class="summary-row"><span>Items</span><strong data-cart-items-count>0</strong></div>
+          <div class="summary-row"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+          <div class="summary-row"><span>Shipping</span><strong>Calculated at checkout</strong></div>
+        </div>
+        <div class="cart-body" data-cart-items style="padding:0;margin-top:18px;"></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>© <span data-year></span> ZYVORA. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="social-links" aria-label="Social media links">
+      <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" type="button" data-back-top aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart drawer">
+  <div class="cart-header">
+    <div class="cart-title-row">
+      <div>
+        <div class="meta">Shopping cart</div>
+        <h3>Your selected items</h3>
+      </div>
+      <button class="circle-btn" type="button" data-cart-close aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+  <div class="cart-body" data-cart-items></div>
+  <div class="cart-footer">
+    <div class="mini-cart-summary">
+      <div class="summary-row"><span>Items</span><strong data-cart-items-count>0</strong></div>
+      <div class="summary-row"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+      <div class="summary-row"><span>Shipping</span><strong>Calculated at checkout</strong></div>
+    </div>
+    <button class="btn btn-primary" type="button" data-checkout-btn>Proceed to payment <i class="fa-solid fa-lock"></i></button>
+    <button class="btn btn-ghost" type="button" data-clear-cart>Clear cart</button>
+  </div>
+</aside>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

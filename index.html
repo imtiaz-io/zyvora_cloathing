@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZYVORA premium ecommerce storefront with a dark modern UI, cart drawer, and commercial feel.">
+  <meta name="theme-color" content="#0f1419">
+  <meta property="og:title" content="ZYVORA — Defined by You">
+  <meta property="og:description" content="ZYVORA premium ecommerce storefront with a dark modern UI, cart drawer, and commercial feel.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://picsum.photos/1200/630?zyvora-commerce">
+  <link rel="canonical" href="https://example.com/index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <title>ZYVORA — Defined by You</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+  <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="ZYVORA home">
+      <strong>ZYVORA</strong>
+      <span>Defined by You</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-nav-link class="active">Home</a><a href="shop.html" data-nav-link class="">Shop</a><a href="about.html" data-nav-link class="">About</a><a href="shipping.html" data-nav-link class="">Shipping</a><a href="contact.html" data-nav-link class="">Contact</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false"></button>
+      <div class="cart-toggle-wrap">
+        <button class="icon-btn" type="button" data-cart-toggle aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </button>
+        <span class="cart-count" data-cart-count>0</span>
+      </div>
+      <button class="hamburger" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-panel">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+<div id="mobile-panel" class="mobile-panel" data-mobile-panel aria-label="Mobile navigation"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="shipping.html">Shipping</a><a href="contact.html">Contact</a></div>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="hero-slider" aria-hidden="true">
+      <div class="hero-slide is-active" data-hero-slide style="--bg-image:url('https://picsum.photos/1600/1200?fashion-premium-1');"></div>
+      <div class="hero-slide" data-hero-slide style="--bg-image:url('https://picsum.photos/1600/1200?fashion-premium-2');"></div>
+      <div class="hero-slide" data-hero-slide style="--bg-image:url('https://picsum.photos/1600/1200?fashion-premium-3');"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="kicker">Commercial fashion storefront</div>
+          <h1>Defined by You.</h1>
+          <p>ZYVORA is designed as a commercial-grade storefront: product browsing, cart persistence, quick checkout, and a premium interface that can be expanded into a full business platform.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="shop.html">Shop Collection <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-ghost" href="product.html?id=2">Featured Product</a>
+          </div>
+          <div class="hero-chip-row">
+            <span class="chip"><i class="fa-solid fa-shield-heart"></i> Trust-first layout</span>
+            <span class="chip"><i class="fa-solid fa-credit-card"></i> Stripe-ready checkout</span>
+            <span class="chip"><i class="fa-solid fa-mobile-screen"></i> Responsive by design</span>
+          </div>
+        </div>
+        <div class="hero-aside reveal" data-delay="1">
+          <div class="hero-visual"><img src="https://picsum.photos/900/1100?fashion-editorial" alt="Editorial fashion image for ZYVORA"></div>
+          <div class="hero-panel">
+            <div>
+              <div class="meta">What it supports</div>
+              <h3>Shopping, checkout, storytelling, and scale.</h3>
+            </div>
+            <div class="mini-line"></div>
+            <p>The structure is made for real-world ecommerce workflows and can be connected later to a backend, admin panel, and payment provider.</p>
+            <div class="grid grid-3" style="grid-template-columns:repeat(3,minmax(0,1fr));">
+              <div class="trust-card"><strong>01</strong><p>Products</p></div>
+              <div class="trust-card"><strong>02</strong><p>Checkout</p></div>
+              <div class="trust-card"><strong>03</strong><p>Orders</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container">
+      <div class="section-head-row reveal">
+        <div><div class="kicker">Featured products</div><h2>Built to feel premium and sell clearly.</h2></div>
+        <p>Use this as a real brand foundation with products, categories, and a checkout flow that feels serious enough for a commercial launch.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card reveal" data-delay="1"><div class="product-media"><img src="https://picsum.photos/900/1000?fashion-1" alt="Minimal Black Tee"><span class="badge">New</span></div><div class="product-body"><div class="product-top"><div><div class="product-title">Minimal Black Tee</div><div class="product-meta">Cotton blend</div></div><div class="price">$25</div></div><p>Soft, clean, and easy to style.</p><div class="product-actions"><button class="btn btn-primary btn-sm" data-add-to-cart data-id="1">Add to Cart</button><a class="btn btn-outline btn-sm" href="product.html?id=1">View</a></div></div></article>
+        <article class="product-card reveal" data-delay="2"><div class="product-media"><img src="https://picsum.photos/900/1000?fashion-2" alt="Ocean Hoodie"><span class="badge">Best seller</span></div><div class="product-body"><div class="product-top"><div><div class="product-title">Ocean Hoodie</div><div class="product-meta">Heavyweight fleece</div></div><div class="price">$40</div></div><p>Relaxed fit with a refined finish.</p><div class="product-actions"><button class="btn btn-primary btn-sm" data-add-to-cart data-id="2">Add to Cart</button><a class="btn btn-outline btn-sm" href="product.html?id=2">View</a></div></div></article>
+        <article class="product-card reveal" data-delay="3"><div class="product-media"><img src="https://picsum.photos/900/1000?fashion-3" alt="Classic Shirt"><span class="badge">Core</span></div><div class="product-body"><div class="product-top"><div><div class="product-title">Classic Shirt</div><div class="product-meta">Sharp fit</div></div><div class="price">$35</div></div><p>Polished drape for flexible styling.</p><div class="product-actions"><button class="btn btn-primary btn-sm" data-add-to-cart data-id="3">Add to Cart</button><a class="btn btn-outline btn-sm" href="product.html?id=3">View</a></div></div></article>
+        <article class="product-card reveal" data-delay="4"><div class="product-media"><img src="https://picsum.photos/900/1000?fashion-4" alt="Tailored Jacket"><span class="badge">Limited</span></div><div class="product-body"><div class="product-top"><div><div class="product-title">Tailored Jacket</div><div class="product-meta">Structured layer</div></div><div class="price">$68</div></div><p>Premium outerwear with a strong silhouette.</p><div class="product-actions"><button class="btn btn-primary btn-sm" data-add-to-cart data-id="4">Add to Cart</button><a class="btn btn-outline btn-sm" href="product.html?id=4">View</a></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section compact">
+    <div class="container split">
+      <div class="media-frame reveal"><img src="https://picsum.photos/1100/900?fashion-studio" alt="Fashion studio workspace with premium lighting"></div>
+      <div class="reveal" data-delay="1">
+        <div class="section-heading"><div class="kicker">Commercial structure</div><h2>Ready for products, orders, and scaling.</h2></div>
+        <p>The site uses shared data, reusable components, and a storefront flow that can be connected to a backend later without rewriting the UI.</p>
+        <div class="bullets">
+          <div class="bullet"><i class="fa-solid fa-circle-check"></i><div><strong>Cart persistence:</strong> items stay saved in localStorage.</div></div>
+          <div class="bullet"><i class="fa-solid fa-circle-check"></i><div><strong>Payment hook:</strong> checkout button is Stripe-ready.</div></div>
+          <div class="bullet"><i class="fa-solid fa-circle-check"></i><div><strong>Easy expansion:</strong> add API, admin, and database later.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>© <span data-year></span> ZYVORA. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="social-links" aria-label="Social media links">
+      <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://www.x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" type="button" data-back-top aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart drawer">
+  <div class="cart-header">
+    <div class="cart-title-row">
+      <div>
+        <div class="meta">Shopping cart</div>
+        <h3>Your selected items</h3>
+      </div>
+      <button class="circle-btn" type="button" data-cart-close aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+  <div class="cart-body" data-cart-items></div>
+  <div class="cart-footer">
+    <div class="mini-cart-summary">
+      <div class="summary-row"><span>Items</span><strong data-cart-items-count>0</strong></div>
+      <div class="summary-row"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+      <div class="summary-row"><span>Shipping</span><strong>Calculated at checkout</strong></div>
+    </div>
+    <button class="btn btn-primary" type="button" data-checkout-btn>Proceed to payment <i class="fa-solid fa-lock"></i></button>
+    <button class="btn btn-ghost" type="button" data-clear-cart>Clear cart</button>
+  </div>
+</aside>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
